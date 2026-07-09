@@ -87,6 +87,12 @@
         ]
       },
       {
+        "group": "Receiving Agents",
+        "pages": [
+          "receiving-agents/partner-page"
+        ]
+      },
+      {
         "group": "Membership Management",
         "pages": [
           "knowledge-base/membership-management/index",
