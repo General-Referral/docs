@@ -1,0 +1,111 @@
+<svg viewBox="0 0 1180 400" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- ============ STEP 1: Transaction closes ============ -->
+  <g>
+    <rect x="8" y="24" width="120" height="24" rx="12" fill="#eef2f7"/>
+    <text x="68" y="40" text-anchor="middle" font-size="12" font-weight="600" fill="#525f7f">Receiving agent</text>
+    <rect x="1" y="60" width="196" height="190" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <circle cx="99" cy="102" r="24" fill="#7f95be"/>
+    <!-- house icon -->
+    <path d="M99 91 l-11 9.5 h4 v10 h14 v-10 h4 z" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+    <text x="99" y="152" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e293b">1. Transaction closes</text>
+    <text x="99" y="176" text-anchor="middle" font-size="12.5" fill="#64748b">
+      <tspan x="99" dy="0">The receiving agent</tspan>
+      <tspan x="99" dy="17">completes the sale</tspan>
+      <tspan x="99" dy="17">or purchase</tspan>
+    </text>
+  </g>
+
+  <!-- arrow 1 -->
+  <path d="M204 155 h30 m-8 -7 l8 7 l-8 7" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ============ STEP 2: Referral fee sent ============ -->
+  <g>
+    <rect x="254" y="24" width="150" height="24" rx="12" fill="#eef2f7"/>
+    <text x="329" y="40" text-anchor="middle" font-size="12" font-weight="600" fill="#525f7f">Receiving brokerage</text>
+    <rect x="247" y="60" width="196" height="190" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <circle cx="345" cy="102" r="24" fill="#7f95be"/>
+    <!-- paper plane icon -->
+    <path d="M334 104 l22 -9 l-9 20 l-4 -8 z M347 107 l9 -12" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="345" y="152" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e293b">2. Referral fee sent</text>
+    <text x="345" y="176" text-anchor="middle" font-size="12.5" fill="#64748b">
+      <tspan x="345" dy="0">Settlement sends the fee</tspan>
+      <tspan x="345" dy="17">to General Referral, LLC</tspan>
+      <tspan x="345" dy="17">(required by NJ law)</tspan>
+    </text>
+  </g>
+
+  <!-- arrow 2 -->
+  <path d="M450 155 h30 m-8 -7 l8 7 l-8 7" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ============ STEP 3: Payment confirmed ============ -->
+  <g>
+    <rect x="512" y="24" width="132" height="24" rx="12" fill="#e6eaf1"/>
+    <text x="578" y="40" text-anchor="middle" font-size="12" font-weight="600" fill="#525f7f">General Referral</text>
+    <rect x="493" y="60" width="196" height="190" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <circle cx="591" cy="102" r="24" fill="#525f7f"/>
+    <!-- open envelope / check icon -->
+    <rect x="581" y="96" width="20" height="14" rx="2" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <path d="M581 98 l10 8 l10 -8" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+    <text x="591" y="152" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e293b">3. Payment confirmed</text>
+    <text x="591" y="176" text-anchor="middle" font-size="12.5" fill="#64748b">
+      <tspan x="591" dy="0">We email you as soon as</tspan>
+      <tspan x="591" dy="17">your commission check</tspan>
+      <tspan x="591" dy="17">arrives</tspan>
+    </text>
+  </g>
+
+  <!-- arrow 3 -->
+  <path d="M696 155 h30 m-8 -7 l8 7 l-8 7" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ============ STEP 4: Request disbursement (YOUR ACTION) ============ -->
+  <g>
+    <rect x="795" y="24" width="82" height="24" rx="12" fill="#fff1e7"/>
+    <text x="836" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#ea580c">Your action</text>
+    <rect x="739" y="60" width="196" height="190" rx="12" fill="#fffaf7" stroke="#ea580c" stroke-width="1.5"/>
+    <circle cx="837" cy="102" r="24" fill="#ea580c"/>
+    <!-- document + pencil icon -->
+    <path d="M829 92 h12 l4 4 v14 h-16 z M833 100 h8 M833 105 h8" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="837" y="152" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e293b">4. Request payout</text>
+    <text x="837" y="176" text-anchor="middle" font-size="12.5" fill="#64748b">
+      <tspan x="837" dy="0">Submit the disbursement</tspan>
+      <tspan x="837" dy="17">form in the member</tspan>
+      <tspan x="837" dy="17">portal</tspan>
+    </text>
+  </g>
+
+  <!-- arrow 4 -->
+  <path d="M942 155 h30 m-8 -7 l8 7 l-8 7" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- ============ STEP 5: Direct deposit ============ -->
+  <g>
+    <rect x="1032" y="24" width="100" height="24" rx="12" fill="#e9f6ee"/>
+    <text x="1082" y="40" text-anchor="middle" font-size="12" font-weight="600" fill="#15803d">Gusto payroll</text>
+    <rect x="984" y="60" width="196" height="190" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <circle cx="1082" cy="102" r="24" fill="#16a34a"/>
+    <!-- banknote icon -->
+    <rect x="1071" y="95" width="22" height="14" rx="2" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="1082" cy="102" r="3.5" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <text x="1082" y="152" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e293b">5. Direct deposit</text>
+    <text x="1082" y="176" text-anchor="middle" font-size="12.5" fill="#64748b">
+      <tspan x="1082" dy="0">Initiated once your check</tspan>
+      <tspan x="1082" dy="17">clears — funds arrive in</tspan>
+      <tspan x="1082" dy="17">2 business days</tspan>
+    </text>
+  </g>
+
+  <!-- ============ TIMELINE ============ -->
+  <line x1="99" y1="300" x2="1082" y2="300" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="99" cy="300" r="5" fill="#7f95be"/>
+  <circle cx="345" cy="300" r="5" fill="#7f95be"/>
+  <circle cx="591" cy="300" r="5" fill="#525f7f"/>
+  <circle cx="837" cy="300" r="5" fill="#ea580c"/>
+  <circle cx="1082" cy="300" r="5" fill="#16a34a"/>
+
+  <text x="222" y="325" text-anchor="middle" font-size="12" fill="#64748b">varies — often the longest wait</text>
+  <text x="468" y="325" text-anchor="middle" font-size="12" fill="#64748b">roughly 1 week</text>
+  <text x="468" y="343" text-anchor="middle" font-size="11" font-style="italic" fill="#94a3b8">delays are usually a misaddressed check</text>
+  <text x="714" y="325" text-anchor="middle" font-size="12" fill="#64748b">as soon as you are notified</text>
+  <text x="959" y="325" text-anchor="middle" font-size="12" fill="#64748b">up to ~1 week</text>
+
+  <text x="590" y="368" text-anchor="middle" font-size="13.5" font-weight="600" fill="#525f7f">Typically 2–4 weeks in total — the biggest variable is how quickly the fee is sent after closing</text>
+</svg>
